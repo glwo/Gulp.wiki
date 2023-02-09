@@ -1,24 +1,8 @@
 
-# Yelp User Stories
-
-## Users
-### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* * When I'm on the /signup page:
-* * * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-* * * I would like the website to log me in upon successful completion of the sign-up form.
-* * * * So that I can seamlessly access the site's functionality
-* * When I enter invalid data on the sign-up form:
-* * * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-* * * So that I can try again without needing to refill forms I entered valid data into.
-### Log in
-### Demo User
-### Log Out
-### Search / Filter
-## Businesses
-## Reviews
-## Profile
-
+![yelp1](https://user-images.githubusercontent.com/112520930/217951368-a2ccbf68-4276-42fe-b637-1dd694b2a992.PNG)
+![yelp2](https://user-images.githubusercontent.com/112520930/217951378-495620c5-e762-4189-abcb-cb615a302f88.PNG)
+![yelp3](https://user-images.githubusercontent.com/112520930/217951385-d69ded84-d6d0-47ea-adaa-9c4f972d7634.PNG)
+![yelp4](https://user-images.githubusercontent.com/112520930/217951388-de0bfebf-601e-4bb0-84db-6367c1e6e4cd.PNG)
 
 
 
