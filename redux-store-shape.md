@@ -1,4 +1,4 @@
-Yelp store shape.
+# Yelp store shape.
 
 ```js
 store = {
