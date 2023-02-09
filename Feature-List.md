@@ -6,7 +6,7 @@
 * Users can use a demo log in feature to realm the site
 * Users can realm the site to see business pages and reviews without needing to be logged in
 * Logged in users can create multiple business pages
-## 2.Search / filters (read & create with backend)
+## 2. Search / filters (read & create with backend)
 * Users can filter by type of business, rating stars, price range, name
 * Users can create a customized filter (stores to the database)
 ## 3. Reviews / ratings:
