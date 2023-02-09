@@ -1,4 +1,3 @@
-Yelp feature list
 
 # Yelp Feature List
 
